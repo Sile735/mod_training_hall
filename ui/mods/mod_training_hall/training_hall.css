@@ -1,0 +1,38 @@
+/* Training Hall: six lessons instead of three. The base game places its three rows 7.5rem apart without giving them a
+   height, so more rows would run out of the list. Every row gets a real, slightly smaller height instead, so the
+   list can scroll if needed. */
+.world-town-screen > .l-training-dialog-container .is-injury-row
+{
+	top: 0 !important;
+	height: 4.8rem;
+}
+
+.world-town-screen > .l-training-dialog-container .is-injury-row .is-icon
+{
+	top: 0.2rem;
+	width: 4.4rem;
+	height: 4.4rem;
+}
+
+.world-town-screen > .l-training-dialog-container .is-injury-row .is-name
+{
+	top: 1.3rem;
+	left: 6.0rem;
+}
+
+.world-town-screen > .l-training-dialog-container .is-injury-row .is-button
+{
+	top: 0.25rem;
+}
+
+/* A lesson this brother cannot learn (learned already, or the perk is already in his perk trees) */
+.world-town-screen > .l-training-dialog-container .is-injury-row.is-unavailable .is-icon
+{
+	-webkit-filter: grayscale(100%);
+	opacity: 0.5;
+}
+
+.world-town-screen > .l-training-dialog-container .is-injury-row.is-unavailable .is-name
+{
+	opacity: 0.5;
+}
