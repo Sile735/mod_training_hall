@@ -1,4 +1,13 @@
-/* Training Hall: six lessons instead of three. The base game places its three rows 7.5rem apart without giving them a
+/* The list starts right below the portrait and ends inside the window, so all seven lessons are visible. (The base game
+   starts it lower and lets it run out of the window, which cuts off everything after the fifth row.) */
+.world-town-screen > .l-training-dialog-container .is-injury-list
+{
+	top: 14.0rem;
+	bottom: auto;
+	height: 35.5rem;
+}
+
+/* Training Hall: seven lessons instead of three. The base game places its three rows 7.5rem apart without giving them a
    height, so more rows would run out of the list. Every row gets a real, slightly smaller height instead, so the
    list can scroll if needed. */
 .world-town-screen > .l-training-dialog-container .is-injury-row

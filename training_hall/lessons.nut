@@ -32,8 +32,19 @@
 		PerkID = "perk.indomitable",
 		Tier = 7,
 		Price = 1800
+	},
+	{
+		ID = 103,
+		Key = "Versatile",
+		Name = "Master of Arms",
+		TreeName = "Versatile",
+		Description = "Sword at dawn, axe at noon, spear by torchlight. An old master of arms puts every weapon on the rack into a man's hands, until none of them feels strange.",
+		PerkID = "perk.rf_weapon_master",
+		Tier = 7,
+		Price = 3000,
+		Note = "Useful only to a brother with at least 2 weapon perk groups: without them, the perk stays locked"
 	}
-];
+].filter(@(_, _lesson) ::Const.Perks.findById(_lesson.PerkID) != null);	// Weapon Master only exists with Reforged
 
 ::TrainingHall.getFlag <- function( _lesson )
 {

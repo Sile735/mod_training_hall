@@ -1,11 +1,12 @@
 // Training Hall - preload / registration
-// Adds three new lessons to the training hall of towns. Each one permanently gives a brother a perk tree that cannot
-// be found anywhere else: Defensive (Shield Expert at tier 3), Aware (Underdog at tier 5), Stoic (Indomitable at tier 7).
+// Adds four new lessons to the training hall of towns. Each one permanently gives a brother a perk tree that cannot
+// be found anywhere else: Defensive (Shield Expert at tier 3), Aware (Underdog at tier 5), Stoic (Indomitable at tier 7),
+// and with Reforged: Versatile (Weapon Master at tier 7).
 
 ::TrainingHall <- {
 	ID = "mod_training_hall",
 	Name = "Training Hall",
-	Version = "0.1.0",	// keep in sync with the GitHub release tag
+	Version = "0.2.0",	// keep in sync with the GitHub release tag
 	GitHubURL = "https://github.com/Sile735/mod_training_hall"
 };
 
@@ -17,7 +18,7 @@ local requiredMods = [
 ::TrainingHall.HooksMod <- ::Hooks.register(::TrainingHall.ID, ::TrainingHall.Version, ::TrainingHall.Name);
 ::TrainingHall.HooksMod.require(requiredMods);
 
-// ">" = load AFTER these mods. Reforged is optional (perk names in tooltips can then be hovered).
+// ">" = load AFTER these mods. Reforged is optional (adds the Weapon Master lesson, and perk names in tooltips can be hovered).
 ::TrainingHall.HooksMod.queue([">mod_msu", ">mod_dynamic_perks", ">mod_reforged"], function() {
 	::TrainingHall.Mod <- ::MSU.Class.Mod(::TrainingHall.ID, ::TrainingHall.Version, ::TrainingHall.Name);
 	::TrainingHall.Mod.Registry.addModSource(::MSU.System.Registry.ModSourceDomain.GitHub, ::TrainingHall.GitHubURL);

@@ -17,6 +17,8 @@ local getLessonTooltip = function( _key, _data )
 		{ id = 11, type = "text", icon = "ui/icons/special.png", text = "The perk still costs a perk point, and can be picked once the brother has reached tier " + lesson.Tier },
 		{ id = 12, type = "text", icon = "ui/icons/special.png", text = "Only taught at training halls, and it lasts for good" }
 	];
+	if ("Note" in lesson)
+		ret.push({ id = 13, type = "text", icon = "ui/icons/special.png", text = lesson.Note });
 
 	local bro = ("entityId" in _data && _data.entityId != null) ? ::Tactical.getEntityByID(_data.entityId) : null;
 	if (bro != null)
